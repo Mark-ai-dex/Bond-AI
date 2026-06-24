@@ -1,21 +1,21 @@
-# 🤖 BOND AI
+#  BOND AI
 
 BOND AI is a conversational AI chatbot built using Python and Streamlit.  
 It uses a transformer-based model to generate responses and provides an interactive web interface.
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 💬 Chat interface using Streamlit
-- 🤖 AI-powered responses
-- 🧠 Uses transformer-based language model
-- 📂 Saves chat history locally
-- ⚡ Easy to run and deploy
+-  Chat interface using Streamlit
+-  AI-powered responses
+-  Uses transformer-based language model
+-  Saves chat history locally
+-  Easy to run and deploy
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python
 - Streamlit
@@ -24,7 +24,7 @@ It uses a transformer-based model to generate responses and provides an interact
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 mdel/
 ├── app.py
 ├── requirements.txt
@@ -34,7 +34,7 @@ mdel/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the repository
 
